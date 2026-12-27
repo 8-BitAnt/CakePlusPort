@@ -24,27 +24,27 @@ public final class ModBlocks {
         () -> new CreeperCakeBlock(cakeProperties())
     );
 
-    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER = registerCake("cake_tower", 6);
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE = registerCake("chocolate_cake", 2);
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE = registerCake("strawberry_cake", 2);
+    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER = registerCake("cake_tower", 6, 0, 26, true);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE = registerCake("chocolate_cake", 2, 0, 8, false);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE = registerCake("strawberry_cake", 2, 0, 8, false);
 
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_1_B = registerCake("chocolate_cake_1_b", 2);
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_2_B = registerCake("chocolate_cake_2_b", 2);
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_3_B = registerCake("chocolate_cake_3_b", 2);
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_4_B = registerCake("chocolate_cake_4_b", 2);
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_5_B = registerCake("chocolate_cake_5_b", 2);
-    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_6_B = registerCake("chocolate_cake_6_b", 2);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_1_B = registerCake("chocolate_cake_1_b", 2, 1, 8, false);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_2_B = registerCake("chocolate_cake_2_b", 2, 2, 8, false);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_3_B = registerCake("chocolate_cake_3_b", 2, 3, 8, false);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_4_B = registerCake("chocolate_cake_4_b", 2, 4, 8, false);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_5_B = registerCake("chocolate_cake_5_b", 2, 5, 8, false);
+    public static final RegistryObject<BiteCakeBlock> CHOCOLATE_CAKE_6_B = registerCake("chocolate_cake_6_b", 2, 6, 8, false);
 
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_1_B = registerCake("strawberry_cake_1_b", 2);
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_2_B = registerCake("strawberry_cake_2_b", 2);
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_3_B = registerCake("strawberry_cake_3_b", 2);
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_4_B = registerCake("strawberry_cake_4_b", 2);
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_5_B = registerCake("strawberry_cake_5_b", 2);
-    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_6_B = registerCake("strawberry_cake_6_b", 2);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_1_B = registerCake("strawberry_cake_1_b", 2, 1, 8, false);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_2_B = registerCake("strawberry_cake_2_b", 2, 2, 8, false);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_3_B = registerCake("strawberry_cake_3_b", 2, 3, 8, false);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_4_B = registerCake("strawberry_cake_4_b", 2, 4, 8, false);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_5_B = registerCake("strawberry_cake_5_b", 2, 5, 8, false);
+    public static final RegistryObject<BiteCakeBlock> STRAWBERRY_CAKE_6_B = registerCake("strawberry_cake_6_b", 2, 6, 8, false);
 
-    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER_1_B = registerCake("cake_tower_1_b", 6);
-    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER_2_B = registerCake("cake_tower_2_b", 6);
-    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER_3_B = registerCake("cake_tower_3_b", 6);
+    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER_1_B = registerCake("cake_tower_1_b", 6, 0, 21, true);
+    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER_2_B = registerCake("cake_tower_2_b", 6, 0, 15, true);
+    public static final RegistryObject<BiteCakeBlock> CAKE_TOWER_3_B = registerCake("cake_tower_3_b", 6, 0, 8, true);
 
     private ModBlocks() {}
 
@@ -72,8 +72,8 @@ public final class ModBlocks {
         });
     }
 
-    private static RegistryObject<BiteCakeBlock> registerCake(String name, int nutrition) {
-        return registerBlock(name, () -> new BiteCakeBlock(cakeProperties(), nutrition));
+    private static RegistryObject<BiteCakeBlock> registerCake(String name, int nutrition, int bites, int height, boolean tall) {
+        return registerBlock(name, () -> new BiteCakeBlock(cakeProperties(), nutrition, bites, height, tall));
     }
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> factory) {

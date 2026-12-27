@@ -13,8 +13,8 @@ public final class BiteCakeBlock extends CakeBlock {
     private final int nutrition;
     private BiteCakeBlock nextStage;
 
-    public BiteCakeBlock(Properties properties, int nutrition) {
-        super(properties);
+    public BiteCakeBlock(Properties properties, int nutrition, int bites, int height, boolean tall) {
+        super(properties, bites, height, tall);
         this.nutrition = nutrition;
     }
 
@@ -37,7 +37,7 @@ public final class BiteCakeBlock extends CakeBlock {
 
         if (!level.isClientSide) {
             int foodLevel = player.getFoodData().getFoodLevel();
-            player.getFoodData().setFoodLevel(Math.min(20, foodLevel + nutrition));
+            player.getFoodData().eat(nutrition, 0.1F);
 
             if (nextStage == null) {
                 level.removeBlock(pos, false);
