@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "1": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "2": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "3": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "4": {
+      "item": "minecraft:cake"
+    },
+    "5": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "6": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "7": {
+      "item": "cakeplus:chocolate_frosting"
+    },
+    "8": {
+      "item": "cakeplus:chocolate_frosting"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item" : "cakeplus:chocolate_cake"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "1": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "2": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "3": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "4": {
+      "item": "cakeplus:creeper_cake"
+    },
+    "5": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "6": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "7": {
+      "item": "cakeplus:vanilla_frosting"
+    },
+    "8": {
+      "item": "cakeplus:vanilla_frosting"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item" : "minecraft:cake"
+  }
+}

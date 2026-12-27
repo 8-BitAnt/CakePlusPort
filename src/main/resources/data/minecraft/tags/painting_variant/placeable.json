@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cakeplus:chocolate_dream",
+    "cakeplus:strawberry_dream",
+    "cakeplus:chocolate_stack",
+    "cakeplus:strawberry_stack",
+    "cakeplus:vanilla_stack",
+    "cakeplus:vanilla_dream",
+    "cakeplus:choc_painting",
+    "cakeplus:straw_painting",
+    "cakeplus:vanil_painting"
+  ]
+}

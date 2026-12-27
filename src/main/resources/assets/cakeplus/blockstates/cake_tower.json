@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cakeplus:block/cake_tower"
+    },
+    "facing=east": {
+      "model": "cakeplus:block/cake_tower",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cakeplus:block/cake_tower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cakeplus:block/cake_tower",
+      "y": 270
+    }
+  }
+}

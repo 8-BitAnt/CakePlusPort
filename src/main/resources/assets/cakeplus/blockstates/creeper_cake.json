@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cakeplus:block/creeper_cake"
+    },
+    "facing=east": {
+      "model": "cakeplus:block/creeper_cake",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cakeplus:block/creeper_cake",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cakeplus:block/creeper_cake",
+      "y": 270
+    }
+  }
+}

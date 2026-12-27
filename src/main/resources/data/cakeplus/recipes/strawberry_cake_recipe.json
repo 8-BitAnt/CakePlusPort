@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "1": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "2": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "3": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "4": {
+      "item": "minecraft:cake"
+    },
+    "5": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "6": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "7": {
+      "item": "cakeplus:strawberry_frosting"
+    },
+    "8": {
+      "item": "cakeplus:strawberry_frosting"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item" : "cakeplus:strawberry_cake"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "cakeplus:custom/chocolate_cake_bite2",
+  "textures": {
+    "all": "cakeplus:block/choc_cake_atlas",
+    "particle": "cakeplus:block/cake_break",
+    "0": "cakeplus:block/choc_cake_atlas"
+  }
+}

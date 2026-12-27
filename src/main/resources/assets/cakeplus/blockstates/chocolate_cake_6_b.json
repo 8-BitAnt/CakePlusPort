@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cakeplus:block/chocolate_cake_6_b"
+    },
+    "facing=east": {
+      "model": "cakeplus:block/chocolate_cake_6_b",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cakeplus:block/chocolate_cake_6_b",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cakeplus:block/chocolate_cake_6_b",
+      "y": 270
+    }
+  }
+}
