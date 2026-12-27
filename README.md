@@ -1,7 +1,6 @@
 # Cake Plus
 
 ![Cake Plus cakes](cake-plus-cakes.png)
-
 ![Cake Plus showcase](cake-plus-showcase.png)
 
 ## Frosting

@@ -1,19 +1,25 @@
 {
   "variants": {
-    "facing=north": {
+    "bites=0": {
+      "model": "cakeplus:block/chocolate_cake"
+    },
+    "bites=1": {
+      "model": "cakeplus:block/chocolate_cake_1_b"
+    },
+    "bites=2": {
+      "model": "cakeplus:block/chocolate_cake_2_b"
+    },
+    "bites=3": {
       "model": "cakeplus:block/chocolate_cake_3_b"
     },
-    "facing=east": {
-      "model": "cakeplus:block/chocolate_cake_3_b",
-      "y": 90
+    "bites=4": {
+      "model": "cakeplus:block/chocolate_cake_4_b"
     },
-    "facing=south": {
-      "model": "cakeplus:block/chocolate_cake_3_b",
-      "y": 180
+    "bites=5": {
+      "model": "cakeplus:block/chocolate_cake_5_b"
     },
-    "facing=west": {
-      "model": "cakeplus:block/chocolate_cake_3_b",
-      "y": 270
+    "bites=6": {
+      "model": "cakeplus:block/chocolate_cake_6_b"
     }
   }
 }
