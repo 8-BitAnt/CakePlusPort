@@ -2,7 +2,7 @@
   "parent": "cakeplus:custom/tall_cake",
   "textures": {
     "all": "cakeplus:block/vanilla_cake_atlas",
-    "particle": "cakeplus:block/cake_break",
+    "particle": "minecraft:block/cake_top",
     "3": "cakeplus:block/vanilla_cake_atlas"
   }
 }
