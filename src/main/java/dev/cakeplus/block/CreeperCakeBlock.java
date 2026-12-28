@@ -1,7 +1,6 @@
 package dev.cakeplus.block;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -14,12 +13,11 @@ public final class CreeperCakeBlock extends CakeBlock {
     }
 
     @Override
-    public InteractionResult use(
+    protected InteractionResult useWithoutItem(
         BlockState state,
         Level level,
         BlockPos pos,
         Player player,
-        InteractionHand hand,
         BlockHitResult hit
     ) {
         if (!level.isClientSide) {

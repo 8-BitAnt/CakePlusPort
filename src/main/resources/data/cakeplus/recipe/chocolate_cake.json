@@ -36,6 +36,6 @@
   },
   "result": {
     "count": 1,
-    "item" : "cakeplus:chocolate_cake"
+    "id" : "cakeplus:chocolate_cake"
   }
 }

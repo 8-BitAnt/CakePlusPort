@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "item": "minecraft:apple"
+      "item": "minecraft:cocoa_beans"
     },
     {
-      "item": "minecraft:pink_dye"
+      "item": "minecraft:cocoa_beans"
     }
   ],
   "result": {
     "count": 8,
-    "item" : "cakeplus:strawberry_frosting"
+    "id" : "cakeplus:chocolate_frosting"
   }
 }

@@ -1,46 +1,43 @@
 plugins {
     id 'eclipse'
     id 'idea'
-    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'net.neoforged.moddev' version '2.0.78'
 }
 
 version = '1.0.4'
 group = 'dev.cakeplus'
 
 base {
-    archivesName = 'cakeplus-forge-1.20.1'
+    archivesName = 'cakeplus-neoforge-1.21.1'
 }
 
-minecraft {
-    mappings channel: 'official', version: '1.20.1'
-    copyIdeResources = true
+neoForge {
+    version = '21.1.92'
 
     runs {
-        configureEach {
-            workingDirectory project.file('run')
-            property 'forge.logging.console.level', 'info'
-
-            mods {
-                cakeplus {
-                    source sourceSets.main
-                }
-            }
+        client {
+            client()
         }
 
-        client {}
-
         server {
-            args '--nogui'
+            server()
+            programArgument '--nogui'
+        }
+
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        cakeplus {
+            sourceSet sourceSets.main
         }
     }
 }
 
-dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
-}
-
 java {
-    toolchain.languageVersion = JavaLanguageVersion.of(17)
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
 }
 
 tasks.withType(JavaCompile).configureEach {
@@ -50,7 +47,7 @@ tasks.withType(JavaCompile).configureEach {
 processResources {
     inputs.property 'version', project.version
 
-    filesMatching('META-INF/mods.toml') {
+    filesMatching('META-INF/neoforge.mods.toml') {
         expand version: project.version
     }
 }

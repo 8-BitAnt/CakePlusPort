@@ -36,6 +36,6 @@
   },
   "result": {
     "count": 1,
-    "item" : "cakeplus:creeper_cake"
+    "id" : "cakeplus:creeper_cake"
   }
 }

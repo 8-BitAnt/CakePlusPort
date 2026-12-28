@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[47,)"
+loaderVersion="[4,)"
 license="MIT"
 [[mods]]
 modId="cakeplus"
@@ -10,14 +10,14 @@ logoFile="cakeplus.png"
 description='''More cakes! Chocolate, strawberry, tower, and Creeper cakes.'''
 displayURL="https://www.curseforge.com/minecraft/mc-mods/cake-plus"
 [[dependencies.cakeplus]]
-modId="forge"
-mandatory=true
-versionRange="[47,)"
+modId="neoforge"
+type="required"
+versionRange="[21.1.92,)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.cakeplus]]
 modId="minecraft"
-mandatory=true
-versionRange="[1.20.1,1.20.2)"
+type="required"
+versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"

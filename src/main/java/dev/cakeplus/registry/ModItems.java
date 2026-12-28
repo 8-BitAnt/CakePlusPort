@@ -1,26 +1,27 @@
 package dev.cakeplus.registry;
 
 import dev.cakeplus.CakePlus;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
 
 public final class ModItems {
-    public static final DeferredRegister<Item> ITEMS =
-        DeferredRegister.create(ForgeRegistries.ITEMS, CakePlus.MOD_ID);
+    public static final DeferredRegister.Items ITEMS =
+        DeferredRegister.createItems(CakePlus.MOD_ID);
     public static final DeferredRegister<CreativeModeTab> CREATIVE_TABS =
-        DeferredRegister.create(net.minecraft.core.registries.Registries.CREATIVE_MODE_TAB, CakePlus.MOD_ID);
+        DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CakePlus.MOD_ID);
 
-    public static final RegistryObject<Item> CHOCOLATE_FROSTING = registerItem("chocolate_frosting");
-    public static final RegistryObject<Item> STRAWBERRY_FROSTING = registerItem("strawberry_frosting");
-    public static final RegistryObject<Item> VANILLA_FROSTING = registerItem("vanilla_frosting");
+    public static final DeferredItem<Item> CHOCOLATE_FROSTING = registerItem("chocolate_frosting");
+    public static final DeferredItem<Item> STRAWBERRY_FROSTING = registerItem("strawberry_frosting");
+    public static final DeferredItem<Item> VANILLA_FROSTING = registerItem("vanilla_frosting");
 
-    public static final RegistryObject<CreativeModeTab> CAKE_PLUS_TAB = CREATIVE_TABS.register(
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CAKE_PLUS_TAB = CREATIVE_TABS.register(
         "cake_plus",
         () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.cakeplus.cake_plus"))
@@ -39,7 +40,7 @@ public final class ModItems {
 
     private ModItems() {}
 
-    private static RegistryObject<Item> registerItem(String name) {
+    private static DeferredItem<Item> registerItem(String name) {
         return ITEMS.register(name, () -> new Item(new Item.Properties()));
     }
 }

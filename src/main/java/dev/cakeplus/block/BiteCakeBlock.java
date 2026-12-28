@@ -7,7 +7,6 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -43,12 +42,12 @@ public final class BiteCakeBlock extends CakeBlock {
     }
 
     @Override
-    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return baseShape;
     }
 
     @Override
-    public void onPlace(BlockState state, Level level, BlockPos pos, BlockState old, boolean moving) {
+    protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState old, boolean moving) {
         if (level.isClientSide || old.is(this)) return;
         BlockPos above = pos.above();
         BlockState top = level.getBlockState(above);
@@ -65,12 +64,11 @@ public final class BiteCakeBlock extends CakeBlock {
     }
 
     @Override
-    public InteractionResult use(
+    protected InteractionResult useWithoutItem(
         BlockState state,
         Level level,
         BlockPos pos,
         Player player,
-        InteractionHand hand,
         BlockHitResult hit
     ) {
         if (!player.canEat(false)) {

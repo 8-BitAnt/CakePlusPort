@@ -19,7 +19,7 @@
       "item": "cakeplus:vanilla_frosting"
     },
     "4": {
-      "item": "minecraft:cake"
+      "item": "cakeplus:creeper_cake"
     },
     "5": {
       "item": "cakeplus:vanilla_frosting"
@@ -36,6 +36,6 @@
   },
   "result": {
     "count": 1,
-    "item" : "minecraft:cake"
+    "id" : "minecraft:cake"
   }
 }

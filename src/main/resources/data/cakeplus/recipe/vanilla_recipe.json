@@ -5,11 +5,11 @@
   ],
   "key": {
     "0": {
-      "item": "cakeplus:strawberry_cake"
+      "item": "minecraft:cake"
     }
   },
   "result": {
     "count": 8,
-    "item" : "cakeplus:strawberry_frosting"
+    "id" : "cakeplus:vanilla_frosting"
   }
 }

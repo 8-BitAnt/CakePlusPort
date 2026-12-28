@@ -1,5 +1,7 @@
 # Cake Plus
 
+NeoForge 1.21.1 version.
+
 ![Cake Plus cakes](cake-plus-cakes.png)
 ![Cake Plus showcase](cake-plus-showcase.png)
 
@@ -31,4 +33,4 @@
 ## Credits
 
 - Original creator: **Meowter**
-- Forge port: **8BitAnt**
+- Forge and NeoForge ports: **8BitAnt**

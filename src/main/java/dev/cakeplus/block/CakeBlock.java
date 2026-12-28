@@ -43,7 +43,7 @@ public class CakeBlock extends Block {
     }
 
     @Override
-    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         if (tall) {
             return Shapes.box(1.0 / 16.0, 0.0, 1.0 / 16.0, 15.0 / 16.0, height, 15.0 / 16.0);
         }
