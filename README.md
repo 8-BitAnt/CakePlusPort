@@ -1,6 +1,10 @@
+> [!NOTE]
+> I was given the right to take over the original CakePlus project and continue the development of it.
+
 # Cake Plus
 
-NeoForge 1.21.1 version.
+**Minecraft version:** 1.21.1  
+**Mod loader:** NeoForge
 
 ![Cake Plus cakes](cake-plus-cakes.png)
 ![Cake Plus showcase](cake-plus-showcase.png)
@@ -33,4 +37,4 @@ NeoForge 1.21.1 version.
 ## Credits
 
 - Original creator: **Meowter**
-- Forge and NeoForge ports: **8BitAnt**
+- Project Maintainer: **8BitAnt**
