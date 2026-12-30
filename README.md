@@ -1,4 +1,10 @@
+> [!NOTE]
+> I was given the right to take over the original CakePlus project and continue the development of it.
+
 # Cake Plus
+
+**Minecraft version:** 1.20.1  
+**Mod loader:** Forge
 
 ![Cake Plus cakes](cake-plus-cakes.png)
 ![Cake Plus showcase](cake-plus-showcase.png)
@@ -31,4 +37,4 @@
 ## Credits
 
 - Original creator: **Meowter**
-- Forge port: **8BitAnt**
+- Project maintainer: **8BitAnt**
