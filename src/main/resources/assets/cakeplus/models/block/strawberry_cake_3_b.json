@@ -1,8 +1,8 @@
 {
   "parent": "cakeplus:custom/strawberry_cake_bite3",
   "textures": {
-    "all": "cakeplus:block/stawberry_cake_atlas",
-    "particle": "cakeplus:block/cake_break",
-    "1": "cakeplus:block/stawberry_cake_atlas"
+    "all": "cakeplus:blocks/stawberry_cake_atlas",
+    "particle": "cakeplus:blocks/cake_break",
+    "1": "cakeplus:blocks/stawberry_cake_atlas"
   }
 }

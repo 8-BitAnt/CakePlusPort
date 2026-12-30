@@ -1,4 +1,10 @@
+> [!NOTE]
+> I was given the right to take over the original CakePlus project and continue the development of it.
+
 # Cake Plus
+
+**Minecraft version:** 1.19.2  
+**Mod loader:** Fabric (requires Fabric API)
 
 ![Cake Plus cakes](cake-plus-cakes.png)
 ![Cake Plus showcase](cake-plus-showcase.png)
@@ -31,4 +37,4 @@
 ## Credits
 
 - Original creator: **Meowter**
-- Forge port: **8BitAnt**
+- Project maintainer: **8BitAnt**

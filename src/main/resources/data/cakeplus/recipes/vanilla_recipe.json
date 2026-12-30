@@ -9,7 +9,7 @@
     }
   },
   "result": {
-    "count": 8,
-    "item" : "cakeplus:vanilla_frosting"
+    "item": "cakeplus:vanilla_frosting",
+    "count": 8
   }
 }

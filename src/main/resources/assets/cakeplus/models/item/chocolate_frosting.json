@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "cakeplus:item/chocolate_frosting"
+    "layer0": "cakeplus:items/chocolate_frosting"
   }
 }

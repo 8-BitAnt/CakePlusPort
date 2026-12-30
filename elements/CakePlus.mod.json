@@ -1,0 +1,11 @@
+{
+  "_fv": 34,
+  "_type": "tab",
+  "definition": {
+    "name": "Cake Plus",
+    "icon": {
+      "value": "Blocks.CAKE"
+    },
+    "showSearch": false
+  }
+}

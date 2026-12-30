@@ -35,7 +35,7 @@
     }
   },
   "result": {
-    "count": 1,
-    "item" : "cakeplus:creeper_cake"
+    "item": "cakeplus:creeper_cake",
+    "count": 1
   }
 }

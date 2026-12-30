@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "stawberry_cake_atlas"
+      },
+      "name": "default"
+    }
+  }
+}

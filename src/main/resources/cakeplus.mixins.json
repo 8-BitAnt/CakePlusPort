@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.mcreator.cakeplus.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+	"CakeplusModRepairItemRecipeMixin"  ],
+  "injectors": {
+	"defaultRequire": 1
+  }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "cakeplus:item/strawberry_cake_inner"
+    "layer0": "cakeplus:items/strawberry_cake_inner"
   }
 }

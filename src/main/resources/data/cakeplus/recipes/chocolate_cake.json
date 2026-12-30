@@ -35,7 +35,7 @@
     }
   },
   "result": {
-    "count": 1,
-    "item" : "cakeplus:chocolate_cake"
+    "item": "cakeplus:chocolate_cake",
+    "count": 1
   }
 }

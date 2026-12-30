@@ -15,7 +15,7 @@
     }
   ],
   "result": {
-    "count": 1,
-    "item" : "cakeplus:cake_tower"
+    "item": "cakeplus:cake_tower",
+    "count": 1
   }
 }
